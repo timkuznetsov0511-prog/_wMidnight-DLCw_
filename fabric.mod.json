@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "midnight_dlc",
+  "version": "${version}",
+  "name": "Midnight DLC",
+  "description": "A purple-themed client HUD and ClickGUI for Minecraft 1.21.11.",
+  "authors": ["Hexobro"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.hexobro.midnight.MidnightDlcClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
